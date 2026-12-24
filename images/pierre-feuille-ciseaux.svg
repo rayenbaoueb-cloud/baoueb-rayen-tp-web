@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" role="img" aria-label="Aperçu du jeu Pierre Feuille Ciseaux">
+  <rect width="400" height="220" fill="#efeafb"/>
+  <circle cx="70" cy="40" r="60" fill="#e3d9f8"/>
+  <circle cx="340" cy="190" r="70" fill="#e3d9f8"/>
+  <circle cx="200" cy="103" r="62" fill="#ffffff" stroke="#ddd6ec" stroke-width="3"/>
+  <circle cx="104" cy="124" r="40" fill="#ffffff" stroke="#ddd6ec" stroke-width="3"/>
+  <circle cx="296" cy="124" r="40" fill="#ffffff" stroke="#ddd6ec" stroke-width="3"/>
+  <path d="M82 133 L82 116 Q82 110 88 110 Q94 110 94 116 L94 113 Q94 107 100 107 Q106 107 106 113 L106 117 Q106 111 112 111 Q118 111 118 117 L118 134 Q118 148 100 150 Q82 148 82 133 Z" fill="#f2c8a9" stroke="#6b4ec4" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M296 150 C280 138 282 118 294 104 C300 112 304 118 304 126 C310 118 316 112 320 108 C324 126 316 144 296 150 Z" fill="#4caf7d" stroke="#2e7d56" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M187 118 L213 140 M213 118 L187 140" stroke="#6b4ec4" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="184" cy="114" r="8" fill="none" stroke="#6b4ec4" stroke-width="4"/>
+  <circle cx="216" cy="114" r="8" fill="none" stroke="#6b4ec4" stroke-width="4"/>
+  <rect x="136" y="180" width="128" height="18" rx="9" fill="#6b4ec4"/>
+  <rect x="156" y="187" width="88" height="4" rx="2" fill="#ffffff" opacity="0.85"/>
+</svg>

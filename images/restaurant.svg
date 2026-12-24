@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" role="img" aria-label="Aperçu du projet site de restaurant">
+  <rect width="400" height="220" fill="#f6ecdd"/>
+  <circle cx="350" cy="190" r="75" fill="#eedcc3"/>
+  <rect x="0" y="0" width="400" height="34" fill="#b25134"/>
+  <rect x="30" y="12" width="90" height="10" rx="5" fill="#f6ecdd" opacity="0.8"/>
+  <rect x="290" y="12" width="80" height="10" rx="5" fill="#f6ecdd" opacity="0.8"/>
+  <ellipse cx="200" cy="174" rx="108" ry="16" fill="#e2d0b5"/>
+  <circle cx="200" cy="122" r="66" fill="#ffffff" stroke="#e2d5c1" stroke-width="3"/>
+  <circle cx="200" cy="122" r="48" fill="#fbf7f0" stroke="#e2d5c1" stroke-width="2"/>
+  <path d="M148 122 A52 52 0 0 1 252 122 Z" fill="#b25134"/>
+  <rect x="144" y="120" width="112" height="7" rx="3.5" fill="#8d3d25"/>
+  <circle cx="200" cy="108" r="6" fill="#8d3d25"/>
+  <rect x="88" y="86" width="5" height="82" rx="2.5" fill="#8d3d25"/>
+  <path d="M78 86 L78 112 Q78 122 86 122 Q94 122 94 112 L94 86 Z" fill="#8d3d25"/>
+  <rect x="307" y="86" width="5" height="82" rx="2.5" fill="#8d3d25"/>
+  <path d="M300 86 L300 118 Q300 128 310 128 L316 128 L316 86 Z" fill="#8d3d25"/>
+  <circle cx="330" cy="60" r="14" fill="#6b7c3f" opacity="0.8"/>
+  <circle cx="348" cy="72" r="9" fill="#6b7c3f" opacity="0.6"/>
+</svg>

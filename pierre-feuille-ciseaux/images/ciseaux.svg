@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Ciseaux">
+  <circle cx="60" cy="60" r="56" fill="#f1ecf8"/>
+  <path d="M48 58 L92 26 M48 62 L92 94" fill="none" stroke="#5b6475" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="38" cy="42" r="13" fill="none" stroke="#7b5cb5" stroke-width="7"/>
+  <circle cx="38" cy="78" r="13" fill="none" stroke="#7b5cb5" stroke-width="7"/>
+  <circle cx="56" cy="60" r="4" fill="#5b6475"/>
+</svg>

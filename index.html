@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr" id="haut">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Page d'accueil des mini-projets HTML, CSS et JavaScript (TP Programmation Web - ESEN La Manouba).">
+    <title>Prénom Nom — Filière — TP Web</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="lien-evitement" href="#projets">Aller directement aux projets</a>
+
+    <header class="hero">
+        <div class="conteneur">
+            <p class="hero__badge">TP Programmation Web · ESEN La Manouba</p>
+            <h1>Baoueb Rayen</h1>
+            <p class="hero__filiere">Filière : à compléter</p>
+            <p class="hero__intro">
+                Retrouvez ici les cinq mini-projets réalisés en HTML, CSS et JavaScript pur :
+                portfolio, restaurant, gestion de tâches, convertisseur et jeu.
+            </p>
+        </div>
+    </header>
+
+    <main class="conteneur">
+        <section class="projets" id="projets" aria-labelledby="projets-titre">
+            <div class="projets__en-tete">
+                <div>
+                    <p class="projets__sur-titre">Portfolio des travaux pratiques</p>
+                    <h2 id="projets-titre">Mini-projets réalisés</h2>
+                </div>
+                <p class="projets__compteur">5 projets</p>
+            </div>
+            <p class="projets__aide">Cliquez sur une carte pour ouvrir directement le projet.</p>
+
+            <ul class="grille-projets">
+                <li>
+                    <article class="carte carte--cv">
+                        <a class="carte__lien" href="cv-portfolio/index.html">
+                            <img class="carte__image" src="images/cv.svg" alt="Aperçu du CV et portfolio personnel">
+                            <div class="carte__contenu">
+                                <span class="carte__numero">Projet 01</span>
+                                <h3 class="carte__titre">CV / Portfolio personnel</h3>
+                                <p class="carte__description">
+                                    Page one-page avec navigation par ancres, mode sombre/clair,
+                                    compétences animées et formulaire de contact validé.
+                                </p>
+                                <ul class="carte__tags">
+                                    <li>Ancres</li>
+                                    <li>Mode sombre</li>
+                                    <li>Formulaire</li>
+                                </ul>
+                                <p class="carte__action">Ouvrir le projet <span aria-hidden="true">→</span></p>
+                            </div>
+                        </a>
+                    </article>
+                </li>
+
+                <li>
+                    <article class="carte carte--restaurant">
+                        <a class="carte__lien" href="restaurant/index.html">
+                            <img class="carte__image" src="images/restaurant.svg" alt="Aperçu du site du restaurant">
+                            <div class="carte__contenu">
+                                <span class="carte__numero">Projet 02</span>
+                                <h3 class="carte__titre">Site d'un restaurant</h3>
+                                <p class="carte__description">
+                                    Carte des plats en grille avec effets au survol, menu hamburger
+                                    responsive et formulaire de réservation validé.
+                                </p>
+                                <ul class="carte__tags">
+                                    <li>Menu responsive</li>
+                                    <li>Grid</li>
+                                    <li>Réservation</li>
+                                </ul>
+                                <p class="carte__action">Ouvrir le projet <span aria-hidden="true">→</span></p>
+                            </div>
+                        </a>
+                    </article>
+                </li>
+
+                <li>
+                    <article class="carte carte--todo">
+                        <a class="carte__lien" href="todo-list/index.html">
+                            <img class="carte__image" src="images/todo.svg" alt="Aperçu de l'application To-Do List">
+                            <div class="carte__contenu">
+                                <span class="carte__numero">Projet 03</span>
+                                <h3 class="carte__titre">Application To-Do List</h3>
+                                <p class="carte__description">
+                                    Ajout de tâches au clic ou avec la touche Entrée, filtres,
+                                    édition, suppression et sauvegarde automatique dans le navigateur.
+                                </p>
+                                <ul class="carte__tags">
+                                    <li>localStorage</li>
+                                    <li>Filtres</li>
+                                    <li>Édition</li>
+                                </ul>
+                                <p class="carte__action">Ouvrir le projet <span aria-hidden="true">→</span></p>
+                            </div>
+                        </a>
+                    </article>
+                </li>
+
+                <li>
+                    <article class="carte carte--convertisseur">
+                        <a class="carte__lien" href="convertisseur/index.html">
+                            <img class="carte__image" src="images/convertisseur.svg" alt="Aperçu du convertisseur d'unités et de devises">
+                            <div class="carte__contenu">
+                                <span class="carte__numero">Projet 04</span>
+                                <h3 class="carte__titre">Convertisseur d'unités</h3>
+                                <p class="carte__description">
+                                    Longueurs, masses, températures et devises avec inversion
+                                    des unités, gestion des erreurs et résultat arrondi.
+                                </p>
+                                <ul class="carte__tags">
+                                    <li>4 catégories</li>
+                                    <li>Inversion</li>
+                                    <li>Arrondi</li>
+                                </ul>
+                                <p class="carte__action">Ouvrir le projet <span aria-hidden="true">→</span></p>
+                            </div>
+                        </a>
+                    </article>
+                </li>
+
+                <li>
+                    <article class="carte carte--pfc">
+                        <a class="carte__lien" href="pierre-feuille-ciseaux/index.html">
+                            <img class="carte__image" src="images/pierre-feuille-ciseaux.svg" alt="Aperçu du jeu Pierre Feuille Ciseaux">
+                            <div class="carte__contenu">
+                                <span class="carte__numero">Projet 05</span>
+                                <h3 class="carte__titre">Pierre–Feuille–Ciseaux</h3>
+                                <p class="carte__description">
+                                    Jeu illustré contre l'ordinateur avec scores, historique,
+                                    victoire au premier à 5 points et bouton « Rejouer ».
+                                </p>
+                                <ul class="carte__tags">
+                                    <li>Hasard</li>
+                                    <li>Scores</li>
+                                    <li>Historique</li>
+                                </ul>
+                                <p class="carte__action">Ouvrir le projet <span aria-hidden="true">→</span></p>
+                            </div>
+                        </a>
+                    </article>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="pied-de-page">
+        <div class="conteneur">
+            <p>TP Programmation Web — Mini-projets HTML / CSS / JavaScript</p>
+            <p><a href="#haut">Retour en haut ↑</a></p>
+        </div>
+    </footer>
+</body>
+</html>

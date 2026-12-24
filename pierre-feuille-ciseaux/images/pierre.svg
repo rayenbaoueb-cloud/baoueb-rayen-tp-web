@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Pierre">
+  <circle cx="60" cy="60" r="56" fill="#e8f0f7"/>
+  <path d="M34 66 L34 48 Q34 40 42 40 Q50 40 50 48 L50 42 Q50 34 58 34 Q66 34 66 42 L66 44 Q66 36 74 36 Q82 36 82 44 L82 50 Q82 44 89 44 Q96 44 96 52 L96 70 Q96 92 72 94 L54 94 Q34 92 34 72 Z"
+        fill="#f2c8a9" stroke="#8b6248" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M44 58 L44 68 M58 52 L58 64 M72 52 L72 64 M85 58 L85 68"
+        stroke="#8b6248" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+</svg>

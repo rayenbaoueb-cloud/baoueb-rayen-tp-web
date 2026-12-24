@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jeu Pierre–Feuille–Ciseaux contre l'ordinateur : scores, historique des manches et première équipe à 5 points.">
+    <title>Pierre–Feuille–Ciseaux</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="site-header__conteneur">
+            <p class="site-header__surtitre">Mini-jeu JavaScript</p>
+            <h1>Pierre – Feuille – Ciseaux</h1>
+            <p>Pierre bat ciseaux, ciseaux bat feuille, feuille bat pierre. Premier à 5 points !</p>
+        </div>
+    </header>
+
+    <main class="conteneur-jeu">
+        <!-- Tableau des scores -->
+        <section class="scores" aria-label="Scores de la partie">
+            <article class="score" id="carte-joueur">
+                <h2 class="score__nom">Vous</h2>
+                <p class="score__valeur" id="score-joueur">0</p>
+            </article>
+            <p class="scores__separateur" aria-hidden="true">VS</p>
+            <article class="score" id="carte-ordinateur">
+                <h2 class="score__nom">Ordinateur</h2>
+                <p class="score__valeur" id="score-ordinateur">0</p>
+            </article>
+        </section>
+
+        <!-- Choix du joueur -->
+        <section class="choix" aria-labelledby="choix-titre">
+            <h2 class="choix__titre" id="choix-titre">Faites votre choix</h2>
+            <div class="choix__boutons" id="choix-boutons">
+                <button class="bouton-choix" type="button" data-choix="pierre">
+                    <img src="images/pierre.svg" alt="" width="120" height="120">
+                    <span>Pierre</span>
+                </button>
+                <button class="bouton-choix" type="button" data-choix="feuille">
+                    <img src="images/feuille.svg" alt="" width="120" height="120">
+                    <span>Feuille</span>
+                </button>
+                <button class="bouton-choix" type="button" data-choix="ciseaux">
+                    <img src="images/ciseaux.svg" alt="" width="120" height="120">
+                    <span>Ciseaux</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Résultat de la manche -->
+        <section class="resultat" id="resultat" aria-live="polite" aria-labelledby="resultat-titre">
+            <h2 class="titre-discret" id="resultat-titre">Résultat de la manche</h2>
+            <p class="resultat__verdict" id="verdict">À vous de jouer !</p>
+            <p class="resultat__details" id="details-manche">Choisissez Pierre, Feuille ou Ciseaux pour lancer une manche.</p>
+        </section>
+
+        <!-- Historique des manches -->
+        <section class="historique" aria-labelledby="historique-titre">
+            <h2 class="historique__titre" id="historique-titre">Historique des manches</h2>
+            <ol class="historique__liste" id="historique-liste"></ol>
+            <p class="historique__vide" id="historique-vide">Aucune manche jouée pour l'instant.</p>
+        </section>
+
+        <section class="actions" aria-label="Actions de la partie">
+            <button class="bouton-reinitialiser" id="bouton-reinitialiser" type="button">
+                Rejouer / Réinitialiser
+            </button>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p><a href="../index.html">Retour à la page d'accueil du TP</a></p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dar Zitouna : restaurant méditerranéen, carte des plats, à propos et réservation en ligne.">
+    <title>Dar Zitouna — Restaurant méditerranéen</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <!-- En-tête avec menu de navigation responsive -->
+    <header class="site-header">
+        <div class="site-header__conteneur">
+            <a class="site-header__marque" href="#accueil">
+                <span class="site-header__symbole" aria-hidden="true">🫒</span>
+                Dar Zitouna
+            </a>
+
+            <button class="bouton-hamburger" id="bouton-hamburger" type="button"
+                    aria-expanded="false" aria-controls="menu-navigation" aria-label="Ouvrir le menu">
+                <span class="bouton-hamburger__barres" aria-hidden="true"></span>
+            </button>
+
+            <nav class="navigation" aria-label="Navigation principale">
+                <ul class="navigation__liste" id="menu-navigation">
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#carte">La carte</a></li>
+                    <li><a href="#apropos">À propos</a></li>
+                    <li><a href="#reservation">Réservation</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Section d'accueil -->
+        <section class="accueil" id="accueil" aria-labelledby="accueil-titre">
+            <div class="accueil__conteneur">
+                <p class="accueil__surtitre">Cuisine méditerranéenne &amp; tunisienne</p>
+                <h1 id="accueil-titre">Le goût de la table, sous l'olivier</h1>
+                <p class="accueil__texte">
+                    À deux pas du centre-ville, Dar Zitouna vous accueille pour savourer des
+                    recettes familiales préparées chaque jour avec des produits frais et locaux.
+                </p>
+                <p class="accueil__actions">
+                    <a class="bouton bouton--primaire" href="#carte">Découvrir la carte</a>
+                    <a class="bouton bouton--contour" href="#reservation">Réserver une table</a>
+                </p>
+            </div>
+        </section>
+
+        <!-- Carte des plats en grille -->
+        <section class="section" id="carte" aria-labelledby="carte-titre">
+            <div class="section__conteneur">
+                <h2 class="section__titre" id="carte-titre">Notre carte</h2>
+                <p class="section__intro">Des plats généreux, à partager ou à savourer seul(e). Prix en dinars tunisiens (TND).</p>
+
+                <div class="grille-plats">
+                    <article class="plat">
+                        <div class="plat__image">
+                            <img src="images/salade.svg" alt="Salade mechouia colorée avec tomates et poivrons grillés" width="320" height="220">
+                        </div>
+                        <div class="plat__corps">
+                            <div class="plat__en-tete">
+                                <h3 class="plat__nom">Salade Mechouia</h3>
+                                <p class="plat__prix">12 TND</p>
+                            </div>
+                            <p class="plat__description">Poivrons et tomates grillés, œuf dur, olives et huile d'olive vierge.</p>
+                            <p class="plat__etiquette">Végétarien</p>
+                        </div>
+                    </article>
+
+                    <article class="plat">
+                        <div class="plat__image">
+                            <img src="images/couscous.svg" alt="Couscous au poulet servi dans un plat traditionnel" width="320" height="220">
+                        </div>
+                        <div class="plat__corps">
+                            <div class="plat__en-tete">
+                                <h3 class="plat__nom">Couscous au poulet</h3>
+                                <p class="plat__prix">24 TND</p>
+                            </div>
+                            <p class="plat__description">Semoule fine, poulet mijoté, légumes de saison et bouillon parfumé.</p>
+                            <p class="plat__etiquette">Spécialité</p>
+                        </div>
+                    </article>
+
+                    <article class="plat">
+                        <div class="plat__image">
+                            <img src="images/pates.svg" alt="Assiette de spaghetti aux fruits de mer et sauce tomate" width="320" height="220">
+                        </div>
+                        <div class="plat__corps">
+                            <div class="plat__en-tete">
+                                <h3 class="plat__nom">Spaghetti aux fruits de mer</h3>
+                                <p class="plat__prix">28 TND</p>
+                            </div>
+                            <p class="plat__description">Pâtes al dente, crevettes, calamars, sauce tomate au basilic frais.</p>
+                        </div>
+                    </article>
+
+                    <article class="plat">
+                        <div class="plat__image">
+                            <img src="images/pizza.svg" alt="Pizza margherita avec tomates, mozzarella et basilic" width="320" height="220">
+                        </div>
+                        <div class="plat__corps">
+                            <div class="plat__en-tete">
+                                <h3 class="plat__nom">Pizza Margherita</h3>
+                                <p class="plat__prix">22 TND</p>
+                            </div>
+                            <p class="plat__description">Pâte fine maison, coulis de tomate, mozzarella fondante et basilic.</p>
+                            <p class="plat__etiquette">Végétarien</p>
+                        </div>
+                    </article>
+
+                    <article class="plat">
+                        <div class="plat__image">
+                            <img src="images/dessert.svg" alt="Part de tiramisu maison saupoudrée de cacao" width="320" height="220">
+                        </div>
+                        <div class="plat__corps">
+                            <div class="plat__en-tete">
+                                <h3 class="plat__nom">Tiramisu maison</h3>
+                                <p class="plat__prix">14 TND</p>
+                            </div>
+                            <p class="plat__description">Mascarpone onctueux, biscuits imbibés de café et cacao amer.</p>
+                        </div>
+                    </article>
+
+                    <article class="plat">
+                        <div class="plat__image">
+                            <img src="images/boisson.svg" alt="Verre de citronnade fraîche avec une paille et une tranche de citron" width="320" height="220">
+                        </div>
+                        <div class="plat__corps">
+                            <div class="plat__en-tete">
+                                <h3 class="plat__nom">Citronnade fraîche</h3>
+                                <p class="plat__prix">7 TND</p>
+                            </div>
+                            <p class="plat__description">Citrons pressés, eau fraîche, menthe et une touche de sucre de canne.</p>
+                            <p class="plat__etiquette">Sans alcool</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- À propos -->
+        <section class="section section--alternee" id="apropos" aria-labelledby="apropos-titre">
+            <div class="section__conteneur apropos">
+                <figure class="apropos__image">
+                    <img src="images/terrasse.svg" alt="Illustration de la terrasse ombragée du restaurant Dar Zitouna" width="400" height="300">
+                </figure>
+                <div class="apropos__texte">
+                    <h2 class="section__titre" id="apropos-titre">À propos</h2>
+                    <p>
+                        Né de l'envie de réunir famille et amis autour d'une cuisine sincère,
+                        Dar Zitouna propose une carte inspirée des recettes de grand-mère et des
+                        saveurs du bassin méditerranéen.
+                    </p>
+                    <p>
+                        Notre terrasse ombragée, notre salle lumineuse et l'accueil chaleureux de
+                        notre équipe font de chaque repas un moment à part. Les légumes sont choisis
+                        chez nos producteurs partenaires et les plats sont préparés à la commande.
+                    </p>
+                    <ul class="apropos__faits">
+                        <li>Cuisine maison, ingrédients locaux</li>
+                        <li>Terrasse ombragée et salle climatisée</li>
+                        <li>Options végétariennes disponibles</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Formulaire de réservation -->
+        <section class="section" id="reservation" aria-labelledby="reservation-titre">
+            <div class="section__conteneur section__conteneur--etroit">
+                <h2 class="section__titre" id="reservation-titre">Réserver une table</h2>
+                <p class="section__intro">Choisissez votre date et le nombre de convives ; nous vous confirmons votre table.</p>
+
+                <form class="formulaire" id="formulaire-reservation" novalidate>
+                    <div class="champ">
+                        <label class="champ__label" for="reservation-nom">Nom complet</label>
+                        <input class="champ__input" type="text" id="reservation-nom" name="nom"
+                               autocomplete="name" required aria-describedby="erreur-nom">
+                        <p class="champ__erreur" id="erreur-nom" role="alert"></p>
+                    </div>
+
+                    <div class="champ">
+                        <label class="champ__label" for="reservation-date">Date de la réservation</label>
+                        <input class="champ__input" type="date" id="reservation-date" name="date"
+                               required aria-describedby="erreur-date">
+                        <p class="champ__erreur" id="erreur-date" role="alert"></p>
+                    </div>
+
+                    <div class="champ">
+                        <label class="champ__label" for="reservation-personnes">Nombre de personnes</label>
+                        <input class="champ__input" type="number" id="reservation-personnes" name="personnes"
+                               min="1" max="20" value="2" required aria-describedby="erreur-personnes">
+                        <p class="champ__erreur" id="erreur-personnes" role="alert"></p>
+                    </div>
+
+                    <div class="champ">
+                        <label class="champ__label" for="reservation-service">Service</label>
+                        <select class="champ__input" id="reservation-service" name="service">
+                            <option value="Déjeuner (12h30)">Déjeuner — 12h30</option>
+                            <option value="Dîner (19h30)">Dîner — 19h30</option>
+                            <option value="Dîner (21h00)">Dîner — 21h00</option>
+                        </select>
+                    </div>
+
+                    <button class="bouton bouton--primaire" type="submit">Confirmer la réservation</button>
+                    <p class="formulaire__statut" id="statut-reservation" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pied de page : horaires et coordonnées -->
+    <footer class="site-footer">
+        <div class="site-footer__conteneur">
+            <section class="site-footer__bloc" aria-labelledby="footer-horaires-titre">
+                <h2 id="footer-horaires-titre">Horaires</h2>
+                <p>Du lundi au dimanche<br>11h30 – 15h00 / 18h30 – 23h00</p>
+            </section>
+            <section class="site-footer__bloc" aria-labelledby="footer-coordonnees-titre">
+                <h2 id="footer-coordonnees-titre">Coordonnées</h2>
+                <p>12, rue des Oliviers — La Manouba<br>
+                   <a href="tel:+21671234567">+216 71 234 567</a><br>
+                   <a href="mailto:contact@dar-zitouna.example">contact@dar-zitouna.example</a></p>
+            </section>
+            <section class="site-footer__bloc" aria-labelledby="footer-liens-titre">
+                <h2 id="footer-liens-titre">Navigation</h2>
+                <p><a href="../index.html">Retour à la page d'accueil du TP</a></p>
+            </section>
+        </div>
+        <p class="site-footer__copyright">© 2026 Dar Zitouna — Restaurant imaginaire créé pour le TP Programmation Web.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Feuille">
+  <circle cx="60" cy="60" r="56" fill="#e7f3e5"/>
+  <path d="M30 90 Q28 42 84 24 Q96 70 56 94 Q42 98 30 90 Z"
+        fill="#6f9e57" stroke="#3f6b35" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M32 90 Q58 62 84 24" fill="none" stroke="#3f6b35" stroke-width="4" stroke-linecap="round"/>
+  <path d="M46 72 L40 56 M58 60 L52 44 M68 48 L64 36 M50 74 L66 76 M62 62 L78 60"
+        fill="none" stroke="#3f6b35" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
+</svg>

@@ -1,0 +1,338 @@
+/* ==========================================================================
+   Page d'accueil du TP — Feuille de styles
+   Organisation : variables, réinitialisation, en-tête, grille des projets,
+   cartes, pied de page, responsive.
+   ========================================================================== */
+
+:root {
+    --couleur-fond: #f5f8fb;
+    --couleur-carte: #ffffff;
+    --couleur-texte: #1b2b3a;
+    --couleur-texte-doux: #4a6075;
+    --couleur-accent: #1f6f66;
+    --couleur-bordure: #d4e0ea;
+    --ombre-carte: 0 8px 24px rgba(27, 43, 58, 0.08);
+    --ombre-carte-survol: 0 16px 36px rgba(27, 43, 58, 0.14);
+    --rayon: 16px;
+    --largeur-max: 1120px;
+    --police: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: var(--police);
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--couleur-texte);
+    background-color: var(--couleur-fond);
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+h1, h2, h3, p, ul {
+    margin-top: 0;
+}
+
+a {
+    color: var(--couleur-accent);
+}
+
+a:focus-visible {
+    outline: 3px solid var(--couleur-accent);
+    outline-offset: 3px;
+}
+
+.conteneur {
+    width: 90%;
+    max-width: var(--largeur-max);
+    margin: 0 auto;
+}
+
+/* Lien d'évitement pour la navigation au clavier */
+
+.lien-evitement {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    padding: 0.75rem 1.25rem;
+    background-color: #ffffff;
+    color: var(--couleur-accent);
+    font-weight: 700;
+    z-index: 10;
+}
+
+.lien-evitement:focus {
+    left: 1rem;
+    top: 1rem;
+}
+
+/* ---------- En-tête ---------- */
+
+.hero {
+    padding: 4rem 0 4.5rem;
+    color: #ffffff;
+    background: linear-gradient(135deg, #16354a 0%, #1f6f66 100%);
+}
+
+.hero__badge {
+    display: inline-block;
+    margin-bottom: 1.25rem;
+    padding: 0.35rem 0.9rem;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+}
+
+.hero h1 {
+    margin-bottom: 0.35rem;
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    line-height: 1.15;
+}
+
+.hero__filiere {
+    margin-bottom: 1.25rem;
+    font-size: 1.15rem;
+    color: #d7efea;
+    font-weight: 600;
+}
+
+.hero__intro {
+    max-width: 44rem;
+    margin-bottom: 0;
+    color: #e8f3f1;
+    font-size: 1.05rem;
+}
+
+/* ---------- Section des projets ---------- */
+
+.projets {
+    padding: 3.5rem 0 4.5rem;
+}
+
+.projets__en-tete {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.projets__sur-titre {
+    margin-bottom: 0.25rem;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--couleur-accent);
+}
+
+.projets h2 {
+    margin-bottom: 0;
+    font-size: clamp(1.6rem, 3.5vw, 2.2rem);
+    line-height: 1.2;
+}
+
+.projets__compteur {
+    margin-bottom: 0;
+    padding: 0.4rem 0.9rem;
+    border: 1px solid var(--couleur-bordure);
+    border-radius: 999px;
+    background-color: var(--couleur-carte);
+    color: var(--couleur-texte-doux);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.projets__aide {
+    margin-bottom: 2rem;
+    color: var(--couleur-texte-doux);
+}
+
+.grille-projets {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    padding: 0;
+    list-style: none;
+}
+
+/* ---------- Cartes de projets ---------- */
+
+.carte {
+    height: 100%;
+}
+
+.carte--cv { --accent: #1f6f66; --accent-clair: #d7efea; }
+.carte--restaurant { --accent: #b25134; --accent-clair: #f6ecdd; }
+.carte--todo { --accent: #2563eb; --accent-clair: #e8f0fd; }
+.carte--convertisseur { --accent: #0f6d78; --accent-clair: #e3f2f4; }
+.carte--pfc { --accent: #6b4ec4; --accent-clair: #efeafb; }
+
+.carte__lien {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow: hidden;
+    border: 1px solid var(--couleur-bordure);
+    border-top: 4px solid var(--accent);
+    border-radius: var(--rayon);
+    background-color: var(--couleur-carte);
+    box-shadow: var(--ombre-carte);
+    color: inherit;
+    text-decoration: none;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.carte__lien:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--ombre-carte-survol);
+    border-color: var(--accent);
+}
+
+.carte__lien:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+}
+
+.carte__image {
+    width: 100%;
+    background-color: var(--accent-clair);
+}
+
+.carte__contenu {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 1.4rem 1.5rem 1.5rem;
+}
+
+.carte__numero {
+    align-self: flex-start;
+    margin-bottom: 0.75rem;
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+    background-color: var(--accent-clair);
+    color: var(--accent);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+}
+
+.carte__titre {
+    margin-bottom: 0.6rem;
+    font-size: 1.2rem;
+    line-height: 1.3;
+    color: var(--couleur-texte);
+}
+
+.carte__description {
+    margin-bottom: 1.1rem;
+    color: var(--couleur-texte-doux);
+    font-size: 0.94rem;
+}
+
+.carte__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-bottom: 1.25rem;
+    padding: 0;
+    list-style: none;
+}
+
+.carte__tags li {
+    padding: 0.2rem 0.6rem;
+    border: 1px solid var(--couleur-bordure);
+    border-radius: 6px;
+    background-color: var(--couleur-fond);
+    color: var(--couleur-texte-doux);
+    font-size: 0.78rem;
+}
+
+.carte__action {
+    margin-top: auto;
+    padding-top: 0.9rem;
+    border-top: 1px solid var(--couleur-bordure);
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+.carte__action span {
+    display: inline-block;
+    transition: transform 0.25s ease;
+}
+
+.carte__lien:hover .carte__action span {
+    transform: translateX(5px);
+}
+
+/* ---------- Pied de page ---------- */
+
+.pied-de-page {
+    padding: 1.75rem 0;
+    border-top: 1px solid var(--couleur-bordure);
+    background-color: var(--couleur-carte);
+    color: var(--couleur-texte-doux);
+    font-size: 0.9rem;
+}
+
+.pied-de-page .conteneur {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+}
+
+.pied-de-page p {
+    margin-bottom: 0;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 600px) {
+    .hero {
+        padding: 3rem 0 3.5rem;
+    }
+
+    .projets {
+        padding: 2.5rem 0 3.5rem;
+    }
+
+    .grille-projets {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .carte__lien,
+    .carte__action span {
+        transition: none;
+    }
+
+    .carte__lien:hover {
+        transform: none;
+    }
+}

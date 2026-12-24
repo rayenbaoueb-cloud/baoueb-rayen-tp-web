@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Convertisseur d'unités (longueur, masse, température) et de devises avec résultat instantané et inversion des unités.">
+    <title>Convertisseur d'unités et de devises</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="site-header__conteneur">
+            <p class="site-header__surtitre">Outil pratique</p>
+            <h1>Convertisseur d'unités &amp; de devises</h1>
+            <p>Choisissez une catégorie, saisissez une valeur et obtenez le résultat instantanément.</p>
+        </div>
+    </header>
+
+    <main class="conteneur-principal">
+        <section class="convertisseur" aria-labelledby="convertisseur-titre">
+            <h2 class="titre-discret" id="convertisseur-titre">Formulaire de conversion</h2>
+
+            <form id="formulaire-conversion" novalidate>
+                <div class="champ champ--categorie">
+                    <label class="champ__label" for="categorie">Catégorie</label>
+                    <select class="champ__controle" id="categorie" name="categorie">
+                        <option value="longueur">Longueur</option>
+                        <option value="masse">Masse</option>
+                        <option value="temperature">Température</option>
+                        <option value="devises">Devises</option>
+                    </select>
+                </div>
+
+                <div class="champ">
+                    <label class="champ__label" for="valeur">Valeur à convertir</label>
+                    <input class="champ__controle" type="text" inputmode="decimal" id="valeur" name="valeur"
+                           value="1" autocomplete="off" aria-describedby="erreur-valeur">
+                    <p class="champ__erreur" id="erreur-valeur" role="alert"></p>
+                </div>
+
+                <div class="unites">
+                    <div class="champ">
+                        <label class="champ__label" for="unite-source">Unité de départ</label>
+                        <select class="champ__controle" id="unite-source" name="unite-source"></select>
+                    </div>
+
+                    <button class="bouton-inverser" id="bouton-inverser" type="button"
+                            title="Inverser les deux unités" aria-label="Inverser l'unité de départ et l'unité d'arrivée">
+                        ⇄
+                    </button>
+
+                    <div class="champ">
+                        <label class="champ__label" for="unite-cible">Unité d'arrivée</label>
+                        <select class="champ__controle" id="unite-cible" name="unite-cible"></select>
+                    </div>
+                </div>
+            </form>
+
+            <section class="resultat" aria-labelledby="resultat-titre">
+                <h2 class="resultat__titre" id="resultat-titre">Résultat</h2>
+                <output class="resultat__valeur" id="resultat" for="valeur unite-source unite-cible" aria-live="polite"></output>
+                <p class="resultat__detail" id="detail-resultat"></p>
+            </section>
+
+            <p class="note">
+                Les taux de change sont des valeurs indicatives définies dans le script JavaScript ;
+                ils ne sont pas actualisés en temps réel.
+            </p>
+        </section>
+
+        <section class="tableaux" aria-labelledby="tableaux-titre">
+            <h2 class="tableaux__titre" id="tableaux-titre">Unités disponibles</h2>
+            <div class="grille-tableaux" id="grille-tableaux"></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p><a href="../index.html">Retour à la page d'accueil du TP</a></p>
+    </footer>
+</body>
+</html>

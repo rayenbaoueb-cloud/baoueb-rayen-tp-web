@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-labelledby="t">
+  <title id="t">Illustration d'un couscous au poulet</title>
+  <rect width="320" height="220" fill="#efe6d5"/>
+  <circle cx="160" cy="112" r="90" fill="#e2d4bc"/>
+  <path d="M74 112 A86 86 0 0 0 246 112 Z" fill="#9c5a36" stroke="#7a4327" stroke-width="4"/>
+  <ellipse cx="160" cy="112" rx="86" ry="34" fill="#e8c97c" stroke="#7a4327" stroke-width="4"/>
+  <ellipse cx="160" cy="110" rx="68" ry="24" fill="#f3d994"/>
+  <ellipse cx="134" cy="108" rx="24" ry="14" fill="#b76a3d" transform="rotate(-12 134 108)"/>
+  <circle cx="186" cy="112" r="12" fill="#d97b3c"/>
+  <circle cx="166" cy="120" r="10" fill="#6f8b4a"/>
+  <path d="M115 106 Q160 90 205 106" fill="none" stroke="#c49b4f" stroke-width="3" stroke-dasharray="5 6"/>
+  <circle cx="150" cy="100" r="5" fill="#c35632"/>
+  <circle cx="198" cy="104" r="5" fill="#c35632"/>
+</svg>

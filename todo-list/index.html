@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Application de gestion de tâches avec filtres, édition et sauvegarde automatique dans le navigateur.">
+    <title>To-Do List — Gestion de tâches</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="site-header__conteneur">
+            <h1>Ma To-Do List</h1>
+            <p>Organisez vos journées, une tâche à la fois.</p>
+        </div>
+    </header>
+
+    <main class="application">
+        <!-- Ajout d'une tâche -->
+        <section class="bloc bloc--ajout" aria-labelledby="ajout-titre">
+            <h2 class="titre-discret" id="ajout-titre">Ajouter une tâche</h2>
+            <form class="formulaire-ajout" id="formulaire-ajout" novalidate>
+                <label class="champ-cache" for="champ-tache">Description de la nouvelle tâche</label>
+                <input class="formulaire-ajout__champ" type="text" id="champ-tache" name="tache"
+                       placeholder="Ex. : Réviser le cours de JavaScript…" autocomplete="off"
+                       aria-describedby="message-statut">
+                <button class="bouton bouton--ajouter" type="submit">Ajouter</button>
+            </form>
+            <p class="message-statut" id="message-statut" role="status" aria-live="polite"></p>
+        </section>
+
+        <!-- Tableau de bord : compteur et filtres -->
+        <section class="bloc bloc--taches" aria-labelledby="taches-titre">
+            <div class="en-tete-taches">
+                <h2 id="taches-titre">Mes tâches</h2>
+                <p class="compteur" id="compteur-taches" aria-live="polite">0 tâche restante</p>
+            </div>
+
+            <fieldset class="filtres">
+                <legend class="champ-cache">Filtrer les tâches</legend>
+                <label class="filtre">
+                    <input type="radio" name="filtre" value="toutes" checked>
+                    <span>Toutes</span>
+                </label>
+                <label class="filtre">
+                    <input type="radio" name="filtre" value="actives">
+                    <span>Actives</span>
+                </label>
+                <label class="filtre">
+                    <input type="radio" name="filtre" value="terminees">
+                    <span>Terminées</span>
+                </label>
+            </fieldset>
+
+            <ul class="liste-taches" id="liste-taches"></ul>
+            <p class="message-vide" id="message-vide" hidden>Aucune tâche à afficher pour le moment.</p>
+
+            <div class="actions-pied">
+                <button class="bouton bouton--discret" id="bouton-nettoyer" type="button">
+                    Effacer les tâches terminées
+                </button>
+                <p class="aide">Vos tâches sont enregistrées automatiquement dans ce navigateur.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p><a href="../index.html">Retour à la page d'accueil du TP</a></p>
+    </footer>
+
+</body>
+</html>

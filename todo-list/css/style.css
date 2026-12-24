@@ -1,0 +1,401 @@
+/* ==========================================================================
+   To-Do List — Feuille de styles
+   Interface centrée, liste de tâches, filtres et état « terminé ».
+   ========================================================================== */
+
+:root {
+    --couleur-fond: #eef3f8;
+    --couleur-carte: #ffffff;
+    --couleur-texte: #1c2b3a;
+    --couleur-texte-doux: #566b7e;
+    --couleur-accent: #2563eb;
+    --couleur-accent-sombre: #1d4ed8;
+    --couleur-succes: #15803d;
+    --couleur-danger: #c62828;
+    --couleur-bordure: #d5e0ec;
+    --couleur-termine: #f1f5f9;
+    --ombre: 0 12px 30px rgba(28, 43, 58, 0.09);
+    --rayon: 14px;
+    --police: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: var(--police);
+    font-size: 1rem;
+    line-height: 1.55;
+    color: var(--couleur-texte);
+    background: linear-gradient(160deg, #e6eef8, var(--couleur-fond) 55%);
+}
+
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid var(--couleur-accent);
+    outline-offset: 3px;
+}
+
+h1, h2 {
+    margin-top: 0;
+    line-height: 1.25;
+}
+
+/* ---------- En-tête ---------- */
+
+.site-header {
+    padding: clamp(2rem, 5vw, 3rem) 1.25rem 1.25rem;
+    text-align: center;
+}
+
+.site-header__conteneur h1 {
+    font-size: clamp(2rem, 5vw, 2.75rem);
+    margin-bottom: 0.35rem;
+}
+
+.site-header__conteneur p {
+    margin: 0;
+    color: var(--couleur-texte-doux);
+}
+
+/* ---------- Conteneur principal ---------- */
+
+.application {
+    width: min(100% - 2rem, 680px);
+    margin: 1rem auto 3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    flex: 1;
+}
+
+.bloc {
+    padding: 1.5rem;
+    border: 1px solid var(--couleur-bordure);
+    border-radius: var(--rayon);
+    background-color: var(--couleur-carte);
+    box-shadow: var(--ombre);
+}
+
+.titre-discret {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.champ-cache {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* ---------- Formulaire d'ajout ---------- */
+
+.formulaire-ajout {
+    display: flex;
+    gap: 0.65rem;
+}
+
+.formulaire-ajout__champ {
+    flex: 1;
+    min-width: 0;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--couleur-bordure);
+    border-radius: 10px;
+    background-color: #f8fafc;
+    color: var(--couleur-texte);
+    font: inherit;
+}
+
+.formulaire-ajout__champ[aria-invalid="true"] {
+    border-color: var(--couleur-danger);
+}
+
+.bouton {
+    padding: 0.75rem 1.25rem;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.bouton:hover {
+    transform: translateY(-1px);
+}
+
+.bouton--ajouter {
+    background-color: var(--couleur-accent);
+    color: #ffffff;
+    flex-shrink: 0;
+}
+
+.bouton--ajouter:hover {
+    background-color: var(--couleur-accent-sombre);
+}
+
+.message-statut {
+    min-height: 1.3em;
+    margin: 0.55rem 0 0;
+    font-size: 0.88rem;
+    color: var(--couleur-danger);
+}
+
+.message-statut--succes {
+    color: var(--couleur-succes);
+}
+
+/* ---------- Compteur et filtres ---------- */
+
+.en-tete-taches {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    margin-bottom: 1rem;
+}
+
+.en-tete-taches h2 {
+    font-size: 1.3rem;
+    margin: 0;
+}
+
+.compteur {
+    margin: 0;
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+    background-color: #e8f0fe;
+    color: var(--couleur-accent-sombre);
+    font-size: 0.88rem;
+    font-weight: 700;
+}
+
+.filtres {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 0 0 1.25rem;
+    padding: 0;
+    border: 0;
+}
+
+.filtre {
+    cursor: pointer;
+}
+
+.filtre input {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+}
+
+.filtre span {
+    display: inline-block;
+    padding: 0.35rem 0.9rem;
+    border: 1px solid var(--couleur-bordure);
+    border-radius: 999px;
+    color: var(--couleur-texte-doux);
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.filtre input:checked + span {
+    background-color: var(--couleur-accent);
+    border-color: var(--couleur-accent);
+    color: #ffffff;
+}
+
+.filtre input:focus-visible + span {
+    outline: 3px solid var(--couleur-accent);
+    outline-offset: 3px;
+}
+
+/* ---------- Liste des tâches ---------- */
+
+.liste-taches {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.tache {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.75rem 0.9rem;
+    border: 1px solid var(--couleur-bordure);
+    border-radius: 10px;
+    background-color: #fbfdff;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.tache:hover {
+    border-color: #a9c2dc;
+}
+
+.tache--terminee {
+    background-color: var(--couleur-termine);
+}
+
+.tache__label {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    min-width: 0;
+    cursor: pointer;
+}
+
+.tache__case {
+    width: 1.2rem;
+    height: 1.2rem;
+    flex-shrink: 0;
+    accent-color: var(--couleur-succes);
+    cursor: pointer;
+}
+
+.tache__texte {
+    overflow-wrap: anywhere;
+}
+
+.tache--terminee .tache__texte {
+    text-decoration: line-through;
+    color: var(--couleur-texte-doux);
+}
+
+.tache__actions {
+    display: flex;
+    gap: 0.35rem;
+    flex-shrink: 0;
+}
+
+.bouton-action {
+    padding: 0.35rem 0.6rem;
+    border: 1px solid var(--couleur-bordure);
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: var(--couleur-texte-doux);
+    font: inherit;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.bouton-action:hover {
+    color: var(--couleur-accent);
+    border-color: var(--couleur-accent);
+}
+
+.bouton-action--supprimer:hover {
+    color: var(--couleur-danger);
+    border-color: var(--couleur-danger);
+}
+
+.bouton-action--enregistrer {
+    color: var(--couleur-succes);
+    border-color: var(--couleur-succes);
+}
+
+/* Mode édition */
+.tache__edition {
+    flex: 1;
+    min-width: 0;
+    padding: 0.45rem 0.65rem;
+    border: 1px solid var(--couleur-accent);
+    border-radius: 8px;
+    font: inherit;
+    color: var(--couleur-texte);
+}
+
+.message-vide {
+    margin: 0;
+    padding: 1.5rem;
+    border: 1px dashed var(--couleur-bordure);
+    border-radius: 10px;
+    text-align: center;
+    color: var(--couleur-texte-doux);
+}
+
+/* ---------- Pied de bloc et footer ---------- */
+
+.actions-pied {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.25rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--couleur-bordure);
+}
+
+.bouton--discret {
+    padding: 0.45rem 0.8rem;
+    background-color: transparent;
+    border-color: var(--couleur-bordure);
+    color: var(--couleur-texte-doux);
+    font-size: 0.88rem;
+}
+
+.bouton--discret:hover {
+    color: var(--couleur-danger);
+    border-color: var(--couleur-danger);
+}
+
+.aide {
+    margin: 0;
+    font-size: 0.82rem;
+    color: var(--couleur-texte-doux);
+}
+
+.site-footer {
+    padding: 1.25rem;
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--couleur-texte-doux);
+}
+
+@media (max-width: 520px) {
+    .bloc {
+        padding: 1.1rem;
+    }
+
+    .formulaire-ajout {
+        flex-direction: column;
+    }
+
+    .tache {
+        flex-wrap: wrap;
+    }
+
+    .tache__actions {
+        margin-left: auto;
+    }
+}

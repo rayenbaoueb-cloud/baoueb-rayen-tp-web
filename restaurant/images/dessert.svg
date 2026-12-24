@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-labelledby="t">
+  <title id="t">Illustration d'un tiramisu maison</title>
+  <rect width="320" height="220" fill="#f3e8da"/>
+  <ellipse cx="160" cy="168" rx="96" ry="20" fill="#e2d0b8"/>
+  <ellipse cx="160" cy="158" rx="86" ry="16" fill="#ffffff" stroke="#d6c2a6" stroke-width="3"/>
+  <path d="M100 112 L160 132 L220 112 L220 148 Q160 170 100 148 Z" fill="#8b5a3c"/>
+  <path d="M100 112 L160 132 L220 112 L160 92 Z" fill="#f5e9d3"/>
+  <path d="M100 130 L160 150 L220 130" fill="none" stroke="#6b422b" stroke-width="4"/>
+  <path d="M100 144 L160 164 L220 144" fill="none" stroke="#6b422b" stroke-width="4"/>
+  <ellipse cx="160" cy="96" rx="34" ry="9" fill="#f7f1e6"/>
+  <circle cx="160" cy="90" r="8" fill="#c9523a"/>
+  <path d="M160 82 Q166 72 174 76" fill="none" stroke="#4f7a43" stroke-width="3" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CV et portfolio personnel : formation, expériences, compétences, projets et contact.">
+    <title>CV / Portfolio — Prénom Nom</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <!-- En-tête : navigation principale et sélecteur de thème -->
+    <header class="site-header">
+        <div class="site-header__conteneur">
+            <a class="site-header__logo" href="#accueil">Baoueb Rayen</a>
+
+            <button class="bouton-theme" id="bouton-theme" type="button" aria-label="Activer le mode sombre" aria-pressed="false">
+                <span class="bouton-theme__icone" aria-hidden="true">☾</span>
+                <span class="bouton-theme__texte">Mode sombre</span>
+            </button>
+
+            <nav class="navigation" aria-label="Navigation principale">
+                <button class="navigation__bascule" id="bouton-menu" type="button"
+                        aria-expanded="false" aria-controls="menu-principal" aria-label="Ouvrir le menu">
+                    ☰
+                </button>
+                <ul class="navigation__liste" id="menu-principal">
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#formation">Formation</a></li>
+                    <li><a href="#experiences">Expériences</a></li>
+                    <li><a href="#competences">Compétences</a></li>
+                    <li><a href="#projets">Projets</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- En-tête de présentation avec photo -->
+        <section class="presentation" id="accueil" aria-labelledby="presentation-titre">
+            <div class="presentation__conteneur">
+                <figure class="presentation__photo">
+                    <img src="images/portrait.svg" alt="Illustration de profil de Prénom Nom, étudiant en économie numérique"
+                         width="400" height="400">
+                </figure>
+                <div class="presentation__texte">
+                    <p class="presentation__surtitre">Étudiant(e) en informatique / économie numérique</p>
+                    <h1 id="presentation-titre">Bonjour, je suis Baoueb Rayen</h1>
+                    <p>
+                        Étudiant(e) à l'École Supérieure de l'Économie Numérique (ESEN — La Manouba),
+                        je découvre et pratique le développement web front-end : HTML5 sémantique,
+                        CSS responsive et JavaScript interactif. Ce portfolio présente mon parcours
+                        et les mini-projets réalisés dans le cadre du TP de Programmation Web.
+                    </p>
+                    <p class="presentation__actions">
+                        <a class="bouton bouton--primaire" href="#projets">Voir mes projets</a>
+                        <a class="bouton bouton--secondaire" href="#contact">Me contacter</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Formation -->
+        <section class="section" id="formation" aria-labelledby="formation-titre">
+            <div class="section__conteneur">
+                <h2 class="section__titre" id="formation-titre">Formation</h2>
+                <div class="grille-cartes">
+                    <article class="carte">
+                        <p class="carte__periode">2025 — 2027</p>
+                        <h3 class="carte__titre">École Supérieure de l'Économie Numérique (ESEN)</h3>
+                        <p class="carte__soustitre">La Manouba — Cycle d'études en économie numérique</p>
+                        <p>Cours de programmation web, bases de données, algorithmique et projets appliqués.</p>
+                    </article>
+                    <article class="carte">
+                        <p class="carte__periode">2022 — 2025</p>
+                        <h3 class="carte__titre">Baccalauréat — Section Sciences d'Informatique</h3>
+                        <p class="carte__soustitre">Lycée à compléter</p>
+                        <p>Option sciences et technologies, avec un intérêt particulier pour l'informatique et le numérique.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Expériences et stages -->
+        <section class="section section--alternee" id="experiences" aria-labelledby="experiences-titre">
+            <div class="section__conteneur">
+                <h2 class="section__titre" id="experiences-titre">Expériences &amp; stages</h2>
+                <div class="grille-cartes">
+                    <article class="carte">
+                        <p class="carte__periode">Été 2026</p>
+                        <h3 class="carte__titre">Stage de découverte en développement web</h3>
+                        <p class="carte__soustitre">Entreprise / association à compléter</p>
+                        <p>
+                            Participation à la création de pages vitrines en HTML et CSS, tests de
+                            responsivité sur mobile et correction d'éléments d'accessibilité.
+                        </p>
+                    </article>
+                    <article class="carte">
+                        <p class="carte__periode">2025 — 2026</p>
+                        <h3 class="carte__titre">Projet de club étudiant : site d'information</h3>
+                        <p class="carte__soustitre">Membre de l'équipe web</h3>
+                        <p>
+                            Conception d'une page d'accueil et d'une liste d'événements en équipe,
+                            avec mise en page Flexbox et formulaire de contact validé côté client.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Compétences (barres animées au défilement) -->
+        <section class="section" id="competences" aria-labelledby="competences-titre">
+            <div class="section__conteneur">
+                <h2 class="section__titre" id="competences-titre">Compétences</h2>
+                <p class="section__intro">Niveaux indicatifs acquis au fil des Travaux Pratiques.</p>
+                <div class="competences-groupes">
+                    <section class="competences-groupe" aria-labelledby="competences-front-titre">
+                        <h3 class="competences-groupe__titre" id="competences-front-titre">Front-end</h3>
+                        <ul class="competences-liste" id="competences-liste">
+                            <li class="competence" data-niveau="90">
+                                <span class="competence__nom">HTML5 sémantique</span>
+                                <span class="competence__piste"><span class="competence__remplissage"></span></span>
+                                <span class="competence__valeur">90 %</span>
+                            </li>
+                            <li class="competence" data-niveau="85">
+                                <span class="competence__nom">CSS3 (Flexbox, Grid, media queries)</span>
+                                <span class="competence__piste"><span class="competence__remplissage"></span></span>
+                                <span class="competence__valeur">85 %</span>
+                            </li>
+                            <li class="competence" data-niveau="80">
+                                <span class="competence__nom">JavaScript (DOM, événements)</span>
+                                <span class="competence__piste"><span class="competence__remplissage"></span></span>
+                                <span class="competence__valeur">80 %</span>
+                            </li>
+                            <li class="competence" data-niveau="70">
+                                <span class="competence__nom">Accessibilité &amp; responsive design</span>
+                                <span class="competence__piste"><span class="competence__remplissage"></span></span>
+                                <span class="competence__valeur">70 %</span>
+                            </li>
+                        </ul>
+                    </section>
+                    <section class="competences-groupe" aria-labelledby="competences-outils-titre">
+                        <h3 class="competences-groupe__titre" id="competences-outils-titre">Outils &amp; méthodes</h3>
+                        <ul class="competences-liste">
+                            <li class="competence" data-niveau="80">
+                                <span class="competence__nom">Git &amp; GitHub Pages</span>
+                                <span class="competence__piste"><span class="competence__remplissage"></span></span>
+                                <span class="competence__valeur">80 %</span>
+                            </li>
+                            <li class="competence" data-niveau="75">
+                                <span class="competence__nom">Validation W3C &amp; débogage navigateur</span>
+                                <span class="competence__piste"><span class="competence__remplissage"></span></span>
+                                <span class="competence__valeur">75 %</span>
+                            </li>
+                            <li class="competence" data-niveau="70">
+                                <span class="competence__nom">Design d'interfaces (SVG, CSS)</span>
+                                <span class="competence__piste"><span class="competence__remplissage"></span></span>
+                                <span class="competence__valeur">70 %</span>
+                            </li>
+                            <li class="competence" data-niveau="65">
+                                <span class="competence__nom">Travail en équipe &amp; documentation</span>
+                                <span class="competence__piste"><span class="competence__remplissage"></span></span>
+                                <span class="competence__valeur">65 %</span>
+                            </li>
+                        </ul>
+                    </section>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projets réalisés -->
+        <section class="section section--alternee" id="projets" aria-labelledby="projets-titre">
+            <div class="section__conteneur">
+                <h2 class="section__titre" id="projets-titre">Projets</h2>
+                <div class="grille-projets">
+                    <article class="carte-projet">
+                        <p class="carte-projet__numero">01</p>
+                        <h3 class="carte-projet__titre">CV / Portfolio personnel</h3>
+                        <p>Page unique, navigation par ancres, mode sombre et formulaire de contact validé.</p>
+                        <a class="carte-projet__lien" href="index.html">Voir ce portfolio</a>
+                    </article>
+                    <article class="carte-projet">
+                        <p class="carte-projet__numero">02</p>
+                        <h3 class="carte-projet__titre">Site de restaurant</h3>
+                        <p>Carte des plats en grille, menu hamburger et formulaire de réservation.</p>
+                        <a class="carte-projet__lien" href="../restaurant/">Ouvrir le projet</a>
+                    </article>
+                    <article class="carte-projet">
+                        <p class="carte-projet__numero">03</p>
+                        <h3 class="carte-projet__titre">To-Do List</h3>
+                        <p>Gestion de tâches avec filtres, édition et sauvegarde dans localStorage.</p>
+                        <a class="carte-projet__lien" href="../todo-list/">Ouvrir le projet</a>
+                    </article>
+                    <article class="carte-projet">
+                        <p class="carte-projet__numero">04</p>
+                        <h3 class="carte-projet__titre">Convertisseur d'unités</h3>
+                        <p>Longueur, masse, température et devises avec inversion instantanée.</p>
+                        <a class="carte-projet__lien" href="../convertisseur/">Ouvrir le projet</a>
+                    </article>
+                    <article class="carte-projet">
+                        <p class="carte-projet__numero">05</p>
+                        <h3 class="carte-projet__titre">Pierre–Feuille–Ciseaux</h3>
+                        <p>Jeu contre l'ordinateur avec scores, historique et victoire à 5 points.</p>
+                        <a class="carte-projet__lien" href="../pierre-feuille-ciseaux/">Ouvrir le projet</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Formulaire de contact avec validation côté client -->
+        <section class="section" id="contact" aria-labelledby="contact-titre">
+            <div class="section__conteneur section__conteneur--etroit">
+                <h2 class="section__titre" id="contact-titre">Contact</h2>
+                <p class="section__intro">Une question ou une proposition de collaboration ? Écrivez-moi.</p>
+
+                <form class="formulaire" id="formulaire-contact" novalidate>
+                    <div class="champ">
+                        <label class="champ__label" for="contact-nom">Nom complet</label>
+                        <input class="champ__input" type="text" id="contact-nom" name="nom"
+                               autocomplete="name" required aria-describedby="erreur-nom">
+                        <p class="champ__erreur" id="erreur-nom" role="alert"></p>
+                    </div>
+
+                    <div class="champ">
+                        <label class="champ__label" for="contact-email">Adresse e-mail</label>
+                        <input class="champ__input" type="email" id="contact-email" name="email"
+                               autocomplete="email" required aria-describedby="erreur-email">
+                        <p class="champ__erreur" id="erreur-email" role="alert"></p>
+                    </div>
+
+                    <div class="champ">
+                        <label class="champ__label" for="contact-message">Message</label>
+                        <textarea class="champ__input champ__input--textarea" id="contact-message"
+                                  name="message" rows="5" required aria-describedby="erreur-message"></textarea>
+                        <p class="champ__erreur" id="erreur-message" role="alert"></p>
+                    </div>
+
+                    <button class="bouton bouton--primaire" type="submit">Envoyer le message</button>
+                    <p class="formulaire__statut" id="statut-formulaire" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="site-footer__conteneur">
+            <p>© 2026 Prénom Nom — CV / Portfolio personnel</p>
+            <p><a href="../index.html">Retour à la page d'accueil du TP</a></p>
+        </div>
+    </footer>
+
+    <button class="bouton-haut" id="bouton-haut" type="button" aria-label="Revenir en haut de la page">
+        ↑
+    </button>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" role="img" aria-label="Aperçu du projet To-Do List">
+  <rect width="400" height="220" fill="#e8f0fd"/>
+  <circle cx="55" cy="40" r="55" fill="#d7e5fc"/>
+  <rect x="62" y="24" width="276" height="172" rx="12" fill="#ffffff"/>
+  <rect x="62" y="24" width="276" height="34" rx="12" fill="#2563eb"/>
+  <rect x="62" y="46" width="276" height="12" fill="#2563eb"/>
+  <rect x="82" y="37" width="96" height="9" rx="4.5" fill="#ffffff" opacity="0.9"/>
+  <circle cx="316" cy="41" r="8" fill="#ffffff" opacity="0.85"/>
+  <rect x="82" y="76" width="20" height="20" rx="5" fill="#15803d"/>
+  <path d="M87 86 L91 90 L98 81" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="114" y="82" width="150" height="8" rx="4" fill="#9fb6d4"/>
+  <rect x="82" y="110" width="20" height="20" rx="5" fill="#15803d"/>
+  <path d="M87 120 L91 124 L98 115" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="114" y="116" width="126" height="8" rx="4" fill="#9fb6d4"/>
+  <rect x="82" y="144" width="20" height="20" rx="5" fill="#ffffff" stroke="#b9cde6" stroke-width="2"/>
+  <rect x="114" y="150" width="164" height="8" rx="4" fill="#1c2b3a" opacity="0.75"/>
+  <rect x="296" y="144" width="24" height="20" rx="5" fill="#e8f0fd"/>
+  <path d="M303 154 L313 154 M308 149 L308 159" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
